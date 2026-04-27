@@ -1,106 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/signature_pad/4.1.4/signature_pad.umd.min.js"></script>
-  <?!= include ('CS/css') ?>
-  <title>ระบบยืม-คืนอุปกรณ์ | KBU-CA-Borrow</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบตรวจสอบทรัพย์สินตามห้อง | คณะนิเทศศาสตร์ มหาวิทยาลัยเกษมบัณฑิต</title>
+    <link rel="icon" href="https://raw.githubusercontent.com/Yodsawat-C/CA-Borrow/main/LogoCA2.png" type="image/png">
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            background-color: #f4f6f9; /* สีพื้นหลังตอนรอโหลด */
+        }
+        iframe {
+            width: 100vw;
+            height: 100vh;
+            border: none;
+            display: block;
+        }
+    </style>
 </head>
-  <body>
-  
-<?!= include ('page/00_FormLogin') ?>
-
-<?!= include ('page/Launcher') ?>
-
-<section id="dashboardPage" style="display:none">
-  <?!= include ('page/Sidebar') ?>
-  <div class="sidebar-overlay"></div>
-
-  <main class="bg-light">
-    <div class="p-2">
-      <?!= include ('page/Navbar') ?>
-
-      <section id="page1" style="display:none">
-        <?!= include ('page/01_Home') ?>
-      </section>
-
-      <section id="page2" style="display:none">
-        <?!= include ('page/02_MaterialDB') ?>
-      </section>
-
-      <section id="page3" style="display:none">
-        <?!= include ('page/03_MaterialApp') ?>
-      </section>
-
-      <section id="page4" style="display:none">
-        <?!= include ('page/04_Report') ?>
-      </section>
-
-      <section id="page5" style="display:none">
-        <?!= include ('page/05_ManageMaterialDB') ?>
-      </section>
-
-      <section id="page6" style="display:none">
-        <?!= include ('page/06_Chat') ?>
-      </section>
-
-      <section id="page7" style="display:none">
-        <?!= include ('page/07_Users') ?>
-      </section>
-
-    </div> </main>
-
-</section>
-
-<section id="bookingDashboardPage" style="display:none">
-  <?!= include ('page/BK_Sidebar') ?>
-  <div class="sidebar-overlay"></div>
-
-  <main class="bg-light">
-    <div class="p-2">
-      <?!= include ('page/BK_Navbar') ?>
-
-      <section id="bkpage1" style="display:none">
-        <?!= include ('page/BK_Home') ?>
-      </section>
-
-      <section id="bkpage2" style="display:none">
-        <?!= include ('page/BK_RequestBooking') ?>
-      </section>
-
-      <section id="bkpage3" style="display:none">
-        <?!= include ('page/BK_ApprovedBooking') ?>
-      </section>
-
-      <section id="bkpage4" style="display:none">
-        <?!= include ('page/BK_ReportBooking') ?>
-      </section>
-
-      <section id="bkpage5" style="display:none">
-        <?!= include ('page/BK_MeetingRoom') ?>
-      </section>
-
-      <section id="bkpage6" style="display:none">
-        <?!= include ('page/BK_DataTableRecUser') ?>
-      </section>
-
-      <section id="bkpage7" style="display:none">
-        <?!= include ('page/BK_DataTableUser') ?>
-      </section>
-
-      <section id="bkpage8" style="display:none">
-        <?!= include ('page/BK_settingsystem') ?>
-      </section>
-
-    </div>
-  </main>
-</section>
-
-  <?!= include ('page/Modal') ?>
-  <?!= include ('page/Setting') ?>
-  <?!= include ('JS/JavaScript') ?>
-  </body>
+<body>
+    <iframe src="https://script.google.com/a/macros/kbu.ac.th/s/AKfycbxqgtmFbyW44CuWse4NRJqxn_OmVuw-bVulc9CLrCX6rkHoMdnfF_T0fgAEcvNWNb_i/exec"></iframe>
+</body>
 </html>
